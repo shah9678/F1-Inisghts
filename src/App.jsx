@@ -8,6 +8,7 @@ import Standings from './pages/Standings.jsx'
 import Telemetry from './pages/Telemetry.jsx'
 import About from './pages/About.jsx'
 import NotFound from './pages/NotFound.jsx'
+import Insights from './pages/Insights.jsx'   // with the other page imports
 
 export default function App() {
   return (
@@ -21,6 +22,7 @@ export default function App() {
         <Route path="session/:sessionKey" element={<RaceDetail />} />
         <Route path="about" element={<About />} />
         <Route path="*" element={<NotFound />} />
+        <Route path="insights" element={<Insights />} />   {/* inside <Route element={<Layout />}> */}
       </Route>
     </Routes>
   )

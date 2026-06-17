@@ -2,6 +2,7 @@ import { NavLink } from 'react-router-dom'
 import {
   IconGauge, IconCalendar, IconTrophy, IconHelmet, IconBolt, IconInfo,
 } from './icons.jsx'
+import { IconSpark } from './icons.jsx'   // add to the existing icon import
 
 const links = [
   { to: '/', label: 'Dashboard', icon: IconGauge, end: true },
@@ -10,6 +11,7 @@ const links = [
   { to: '/drivers', label: 'Grid', icon: IconHelmet },
   { to: '/telemetry', label: 'Pace lab', icon: IconBolt },
   { to: '/about', label: 'About', icon: IconInfo },
+  { to: '/insights', label: 'Insights', icon: IconSpark },
 ]
 
 export default function Sidebar() {

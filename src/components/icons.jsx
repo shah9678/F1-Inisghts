@@ -9,7 +9,9 @@ const base = {
   strokeLinecap: 'round',
   strokeLinejoin: 'round',
 }
-
+export const IconSpark = (p) => (
+  <svg {...base} {...p}><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/></svg>
+)
 export const IconGauge = (p) => (
   <svg {...base} {...p}><path d="M12 14l4-4" /><path d="M3.34 19a10 10 0 1 1 17.32 0" /><circle cx="12" cy="14" r="1.5" /></svg>
 )
